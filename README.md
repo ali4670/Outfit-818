@@ -1,5 +1,7 @@
 # OUTFIT-818 🛍️
 
+![Project banner](./assets/banner.svg)
+
 A fully functional e-commerce clothing website built with Laravel PHP Framework, featuring modern design and comprehensive shopping functionalities.
 
 ## ✨ Features
